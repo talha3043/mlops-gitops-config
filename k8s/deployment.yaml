@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/talha3043/mlops-lab:NEW_SHA_TAG
+          image: ghcr.io/talha3043/mlops-lab:sha-71f2c2c
           ports:
             - containerPort: 8000
           readinessProbe:
